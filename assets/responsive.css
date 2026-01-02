@@ -1,0 +1,318 @@
+
+@media (min-width:320px) and (max-width: 530px){
+  
+}
+@media (min-width:320px) and (max-width: 767px){
+  .title-letter.circle-video-container{
+    width: 0.6em;
+    height: 0.6em;
+    margin-top: -0.7rem;
+  }
+  .gif_triangle_pole img{width: 55%;}
+  .login-btn{padding: 3px 16px 2px 16px;}
+  .overlaySoilFg, .overlaySoilFgFour, .overlaySoilFgEite{display: block;}
+  .reported-maps-grid .map-card .bxSh1{
+    border-radius: 5px;
+  }
+  .hero-soil {
+    height: 100%!important;
+  }
+  .reported-maps-section{margin-top: -10px;}
+  header{padding: 10px 20px;}
+  .ellipPos img{width: 250px; height: 250px;}
+  .title-letter{font-size: 2.9rem;}
+  .titlePara{font-size: 0.7rem;}
+  .twoCombineSectore .map-container{height: 500px; width: 85vw;}
+  .section-one{height: 15rem;}
+  .section-two{height: 32.313rem;}
+  .curveAddingBg{height: 18rem;}
+  .videoRoundedContent{width: 6rem;
+    height: 6rem;bottom: 8rem;}
+  .common_title_fuj{bottom: 0rem;}
+  .common_title_fuj .alltitleCm{font-size: 2rem;}
+  .lgShow{display: none;}
+   .lgHide{display: block; padding: 0 1rem; font-size: 0.8rem;}
+   .grid_Section_four{display: grid; grid-template-columns: repeat(1, minmax(0, 1fr)); padding: 0px 1rem; gap:1rem 1.5rem}
+    .soil_group_boxes{padding-top: 3rem;
+    margin-top: -1px;}
+    .reported-maps-title{font-size: 1.8rem;}
+  .reported-maps-grid{padding: 0 1rem;}
+  .posAbsoluteAdd2, .posAbsoluteAdd3{height: 4rem; width: 100%; bottom: 0; padding: 7px 0.8rem;}
+  .footer-section{padding: 2rem 1rem 1rem 1rem;}
+  .flexAddprops{display: block;}
+  .flexAddprops .div1{margin-bottom: 10px;}
+  .footer-bottom-row{display: grid;
+    grid-template-columns: repeat(1, minmax(0, 1fr)); text-align: center;}
+  .headingSoilBoxes .head1{font-size: 0.6rem;}
+  .headingSoilBoxes p{font-size: 0.5rem;}
+  .posSoilFour{padding: 0 1rem 0 1.4rem;}
+  .posSoilEight{padding: 0 1rem 0 1rem;}
+  .grid_Section_four{margin-bottom: 1rem;}
+  .posAbsoluteAdd{bottom: 0.2rem; padding: 7px 0.8rem;}
+  
+}
+@media (min-width:767px) and (max-width: 999px){
+  .title-letter.circle-video-container{
+    margin-top: -1.5rem;
+  }
+  .login-btn{padding: 3px 16px 2px 16px;}
+  .posAbsoluteAdd2{bottom: 0rem; padding: 7px 0rem;height: auto;}
+  .posAbsoluteAdd{bottom: 0rem; padding: 7px 0rem;}
+  .posAbsoluteAdd3{bottom: 0rem; padding: 7px 0rem; height: 10rem;}
+  .overlaySoilFgFour{display: block;}
+  
+  .overlaySoilFgFour{
+    border-radius: 60px;
+    border-bottom-left-radius: 100px;
+  }
+  .reported-maps-section{margin-top: -1px;}
+  .title-letter{font-size: 5.5rem;}
+  .twoCombineSectore .map-container{width: 85vw;}
+  .videoRoundedContent{width: 13rem; height: 13rem; bottom: 13rem;}
+  .lgShow{display: none;} 
+  .lgHide{display: block; padding: 0 5rem;}
+  .common_title_fuj{bottom: 1rem;}
+  .grid_Section_four{display: grid; grid-template-columns: repeat(1, minmax(0, 1fr)); padding: 0px 2rem;}
+  .soil_group_boxes{margin-top: -1px;
+    z-index: 1;
+    padding-top: 1.5rem;}
+    .reported-maps-title{font-size: 2.7rem;}
+  .reported-maps-grid{padding: 0 1rem;}
+  .footer-section{padding: 2rem 1rem 1rem 2rem;}
+  .flexAddprops{gap: 4rem;}
+  .footer-bottom-row{display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));}
+  .footer-bottom-row  .footer-links{grid-column: span 2;
+    text-align: center;}
+}
+@media (min-width:1000px) and (max-width: 1199px){
+  .posAbsoluteAdd2{bottom: 0rem; padding: 7px 0rem;height: auto;}
+  .posAbsoluteAdd{bottom: 0rem; padding: 7px 0rem;}
+  .posAbsoluteAdd3{bottom: 0rem; padding: 7px 0rem; height: 10rem;}
+  .posSoilFour{padding: 0 1rem 0 2rem;}
+  .overlaySoilFg, .overlaySoilFgFour, .overlaySoilFgEite{display: block;}
+  .overlaySoilFg{
+    clip-path: polygon(0 0, 100% 0%, 86% 100%, 0% 100%);
+    border-radius: 25px;
+    border-bottom-right-radius: 74px;
+    border-top-right-radius: 35px;
+  }
+  .overlaySoilFgFour{
+    border-radius: 40px;
+    border-bottom-left-radius: 60px;
+  }
+  .overlaySoilFgEite{
+    border-radius: 44px;
+    border-top-left-radius: 69px;
+  }
+  .title-letter{font-size: 5.5rem;}
+  .twoCombineSectore .map-container{width: 85vw;}
+  .videoRoundedContent{width: 13rem; height: 13rem; bottom: 13rem;}
+  .lgShow{display: none;} 
+  .lgHide{display: block; padding: 0 5rem;}
+  .common_title_fuj{bottom: 1rem;}
+  .grid_Section_four{gap: 2rem;grid-template-columns: repeat(3, minmax(0, 1fr)); padding: 0px 2rem;}
+  .soil_group_boxes{margin-top: -1px;
+    z-index: 1;
+    padding-top: 2rem;}
+    .reported-maps-title{font-size: 2.7rem;}
+  .reported-maps-grid{padding: 0 1rem;}
+  .footer-section{padding: 2rem 1rem 1rem 2rem;}
+  .flexAddprops{gap: 4rem;}
+  
+}
+@media (min-width:1270px) and (max-width: 1370px){
+  .posAbsoluteAdd2, .posAbsoluteAdd{bottom: 0rem; padding: 7px 0rem;}
+  .posAbsoluteAdd3{bottom: 0.7rem;}
+  .reported-maps-section{margin-top: -1px;}
+  .headingSoilBoxes p{font-size: 0.81rem;}
+  .overlaySoilFgFour, .overlaySoilFgEite{display: block;}
+  
+  .overlaySoilFgFour{
+    border-radius: 40px;
+    border-bottom-left-radius: 70px;
+  }
+  .overlaySoilFgEite{
+    border-radius: 44px;
+    border-top-left-radius: 69px;
+  }
+  .footer-bottom-row{font-size: 0.9rem;}
+}
+@media (min-width:1540px) and (max-width: 1700px){
+  .headingSoilBoxes p{font-size: 0.9rem;}
+  .headingSoilBoxes .head1{font-size: 1.2rem;}
+  .posAbsoluteAdd2, .posAbsoluteAdd{bottom: 0rem; padding: 7px 0rem;}
+  .posAbsoluteAdd3{bottom: 0.7rem;}
+  .footer-bottom-row{font-size: 0.9rem;}
+}
+@media (min-width:1890px) and (max-width: 1930px){
+  .title-letter{font-size: 8rem;}
+  .titlePara { font-size: 1.65rem;}
+  .login-btn, .headingSoilBoxes p { font-size: 1rem;}
+  .footer-section, .footer-bottom-row {font-size: 1.3rem;}
+  .common_title_fuj .alltitleCm, .reported-maps-title{font-size: 3.7rem;}
+  .paraTitle{font-size: 1.5rem;}
+  .headingSoilBoxes .head1{font-size: 1.3rem;}
+  .grid_Section_four .cmImg img {
+    width: 100%;
+    height: 100%;
+  }
+  .section-two{height: 58rem;}
+  .twoCombineSectore .map-container{height: 77vh; margin-top: 2rem;}
+  .section-one{height: 27.875rem;}
+  .soil_group_boxes{padding-top: 1rem;}
+  .reported-maps-title{margin-bottom: 3rem!important;}
+  .posSoilFour{padding: 0 1.5rem 0 4rem;}
+  .posSoilTwo{padding: 0 2rem 0.7rem 2rem;}
+}
+@media screen and (min-width: 1910px) and (max-width: 1930px) and (min-height: 1200px) and (max-height: 1220px){
+  .section-two{height: 63rem;}
+}
+
+@media (min-width:2030px) and (max-width: 2050px){
+  .title-letter{font-size: 8rem;}
+  .titlePara { font-size: 1.65rem;}
+  .login-btn, .headingSoilBoxes p, .footer-section, .footer-bottom-row{ font-size: 1rem;}
+  .common_title_fuj .alltitleCm, .reported-maps-title{font-size: 3.2rem;}
+  .paraTitle{font-size: 1.3rem;}
+  .headingSoilBoxes .head1{font-size: 1.3rem;}
+  .grid_Section_four .cmImg img {
+    width: 100%;
+    height: 100%;
+  }
+  .section-two{height: 53rem;}
+  .twoCombineSectore .map-container{height: 77vh;}
+  .posHeadingSoil{width: 89%;}
+  .posSoilFour{padding: 0px 2rem 0 4rem;}
+  .posSoilTwo{padding: 0 2rem;}
+}
+@media (min-width:2300px) and (max-width: 2310px){
+  .title-letter{font-size: 9rem;}
+  .titlePara { font-size: 1.9rem;}
+  .login-btn, .headingSoilBoxes p, .footer-section, .footer-bottom-row{ font-size: 1.2rem;}
+  .common_title_fuj .alltitleCm, .reported-maps-title{font-size: 3.2rem;}
+  .paraTitle{font-size: 1.3rem;}
+  .headingSoilBoxes .head1{font-size: 1.3rem;}
+  .grid_Section_four .cmImg img {
+    width: 100%;
+    height: 100%;
+  }
+  .section-two{height: 53rem;}
+  .twoCombineSectore .map-container{height: 68vh;}
+  .posHeadingSoil{width: 88%;}
+  .posSoilFour{padding: 0px 2rem 0 4rem;}
+  .posSoilTwo{padding: 0 2rem;}
+}
+@media (min-width:2550px) and (max-width: 2565px){
+  .title-letter{font-size: 12rem;}
+  .titlePara { font-size: 2.3rem;}
+  .login-btn{font-size: 1.7rem}
+   .headingSoilBoxes p, .footer-section, .footer-bottom-row{ font-size: 1.5rem;}
+  .common_title_fuj .alltitleCm, .reported-maps-title{font-size: 5.2rem;}
+  .paraTitle{font-size: 2rem;}
+  .headingSoilBoxes .head1{font-size: 2rem;}
+  .grid_Section_four .cmImg img {
+    width: 100%;
+    height: 100%;
+  }
+  .section-two{height: 75rem;}
+  .twoCombineSectore .map-container{height: 75vh;}
+  header{height: 5.438rem;}
+  .logo {
+      height: 3.7rem;
+  }
+  .segmentCenter{padding: 20rem 0 0 0}
+  .common_title_fuj{bottom: 0;}
+  .soil_group_boxes{padding-top: 5rem;}
+  .posAbsoluteAdd2{height: 22rem;}
+  .posAbsoluteAdd3{height: 22rem;  width: 22rem;}
+  .reported-maps-section { padding-top: 5rem !important;}
+  .reported-maps-grid{margin-top: 3rem; gap: 3.1rem;}
+  .posHeadingSoil{width: 100%; padding: 0 7rem 0rem 3rem;}
+  .posSoilFour{padding: 0px 3rem 0 8rem;}
+  .posSoilTwo{padding: 0 3rem;}
+  .posthreeBtm{bottom: 2.5rem;}
+  .posSoilEight{padding: 0 2rem 0 3rem;}
+}
+@media (min-width:3200px) and (max-width: 3210px) {
+  .title-letter{font-size: 12rem;}
+  .titlePara { font-size: 2.3rem;}
+  .login-btn{font-size: 1.7rem}
+   .headingSoilBoxes p { font-size: 1.5rem;}
+.footer-section, .footer-bottom-row{ font-size: 1.8rem;}
+  .common_title_fuj .alltitleCm, .reported-maps-title{font-size: 5.2rem;}
+  .paraTitle{font-size: 2rem;}
+  .headingSoilBoxes .head1{font-size: 2rem;}
+  .grid_Section_four .cmImg img {
+    width: 100%;
+    height: 100%;
+  }
+  .section-two{height: 75rem;}
+  .twoCombineSectore .map-container{height: 75vh;}
+  header{height: 5.438rem;}
+  .logo {
+      height: 3.7rem;
+  }
+  .segmentCenter{padding: 20rem 0 0 0}
+  .common_title_fuj{bottom: 0;}
+  .soil_group_boxes{padding-top: 5rem;}
+  .posAbsoluteAdd2{height: 22rem;}
+  .posAbsoluteAdd3{height: 22rem;  width: 22rem;}
+  .reported-maps-section { padding-top: 5rem !important;}
+  .reported-maps-grid{margin-top: 3rem; gap: 3.1rem;}
+  .posHeadingSoil{width: 100%; padding: 0 7rem 0rem 3rem;}
+  .posSoilFour{padding: 0px 3rem 0 8rem;}
+  .posSoilTwo{padding: 0 3rem;}
+  .posthreeBtm{bottom: 2.5rem;}
+  .posSoilEight{padding: 0 2rem 0 3rem;}
+}
+@media (min-width:3050px) and (max-width: 3080px){
+  .title-letter{font-size: 12rem;}
+  .titlePara { font-size: 2.3rem;}
+  .login-btn{font-size: 1.7rem}
+   .headingSoilBoxes p, .footer-section, .footer-bottom-row{ font-size: 1.5rem;}
+  .common_title_fuj .alltitleCm, .reported-maps-title{font-size: 5.2rem;}
+  .paraTitle{font-size: 2rem;}
+  .headingSoilBoxes .head1{font-size: 2rem;}
+  .grid_Section_four .cmImg img {
+    width: 100%;
+    height: 100%;
+  }
+  .section-two{height: 75rem;}
+  .twoCombineSectore .map-container{height: 75vh;}
+  header{height: 5.438rem;}
+  .logo {
+      height: 3.7rem;
+  }
+  .segmentCenter{padding: 20rem 0 0 0}
+  .common_title_fuj{bottom: 0;}
+  .soil_group_boxes{padding-top: 5rem;}
+  .posAbsoluteAdd2{height: 22rem;}
+  .posAbsoluteAdd3{height: 22rem;  width: 22rem;}
+  .reported-maps-section { padding-top: 5rem !important;}
+  .reported-maps-grid{margin-top: 3rem; gap: 3.1rem;}
+  .posHeadingSoil{width: 100%; padding: 0 7rem 0rem 3rem;}
+  .posSoilFour{padding: 0px 3rem 0 8rem;}
+  .posSoilTwo{padding: 0 3rem;}
+  .posthreeBtm{bottom: 2.5rem;}
+  .posSoilEight{padding: 0 2rem 0 3rem;}
+}
+@media (min-width:4000px) and (max-width: 5000px){
+  header{zoom: 2.5;}
+  .title-letter{font-size: 20rem;}
+  .segmentCenter{padding: 16rem 0 0 0;}
+  .titlePara{font-size: 4rem;}
+  .ellipPos img{zoom: 2;}
+  .section-one{height: 50.875rem; zoom: 1.2;}
+  .section-two{height: 80.313rem; zoom: 1.5;}
+  .twoCombineSectore .map-container iframe{zoom: 2;}
+  .twoCombineSectore .map-container{height: 63%; top: 3rem;}
+  .curveAddingBg{zoom: 2.3;}
+  .videoRoundedContent{bottom: 14rem; zoom: 2;}
+  .common_title_fuj{bottom: 3rem;zoom: 2.5;}
+  .headingSoilBoxes{zoom: 3;}
+  .reported-maps-title{zoom: 2.5; margin-top: 2.6rem;}
+  .posAbsoluteAdd2, .posAbsoluteAdd3{height: auto; width: auto; zoom: 0.7;}
+  .posAbsoluteAdd3{bottom: 5rem;left: 5rem;}
+  .footer-section{zoom: 2.5;}
+}

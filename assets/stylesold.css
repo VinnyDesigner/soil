@@ -1,0 +1,656 @@
+/* New CSS Start---------------- */
+@font-face {
+    font-family:'Tajawal-Regular';
+    src: url('assets/font/Tajawal-Regular.ttf') format('truetype');
+}
+@font-face {
+    font-family:'Tajawal-Medium';
+    src: url('assets/font/Tajawal-Medium.ttf') format('truetype');
+}
+@font-face {
+    font-family:'Tajawal-Bold';
+    src: url('assets/font/Tajawal-Bold.ttf') format('truetype');
+}
+@font-face {
+    font-family:'Tajawal-Black';
+    src: url('assets/font/Tajawal-Black.ttf') format('truetype');
+}
+:root {
+  --font-tajawal-regular: 'Tajawal-Regular'; 
+  --font-tajawal-medium: 'Tajawal-Medium'; 
+  --font-tajawal-bold: 'Tajawal-Bold'; 
+  --font-tajawal-black: 'Tajawal-Black'; 
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-tajawal-regular);
+  /* background: linear-gradient(to bottom, #cceae7 0%, #bce2f3 50%, #99dbf5 100%); */
+  min-height: 100vh;
+}
+
+header {
+    position: relative;
+    width: 100%;
+    height: 3.438rem;
+    background: linear-gradient(45deg, #7fd7de, #77cdcf);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 40px;
+    box-sizing: border-box;
+}
+
+.logo {
+    height: 32px;
+}
+
+.login-btn {
+  padding: 3px 16px;
+  background: linear-gradient(154deg, #b7e7ea, #9af1f4);
+  border-radius: 25px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  border: 1px solid #fff;
+  font-family: var(--font-tajawal-bold);
+}
+/* New CSS End -------- */
+
+
+
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  top: -320px;
+ }
+.hero {
+  position: relative;
+  background: url('assets/images/background.jpg') center center/cover no-repeat;
+  min-height: 480px;
+  width: 100%;
+  z-index: 1;
+  overflow: hidden;
+}
+
+
+ .mountain-img {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  transform: translateX(-50%) translateY(0);
+  width: 100vw;
+  max-width: 1600px;
+  z-index: 1;
+  pointer-events: none;
+  transition: transform 0.3s cubic-bezier(.4,0,.2,1);
+}
+
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+}
+/* Background image for Soil Monitoring section */
+.hero {
+  position: relative;
+  background: url('assets/images/background.jpg') center center/cover no-repeat;
+  min-height: 480px;
+  width: 100%;
+  z-index: 1;
+}
+/* Title Soil Monitoring letter spacing */
+.title-soil {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.04em;
+  font-size: 2.8em;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+ .title-letter {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 0.01em;
+}
+
+/* Make the video 'o' smaller than other letters */
+.title-letter.circle-video-container {
+  width: 0.56em;
+  height: 0.56em;
+  min-width: 0.56em;
+  min-height: 0.56em;
+  margin: 0 0.01em;
+  vertical-align: middle;
+}
+/* Circular video container for the 'o' in Soil Monitoring */
+.circle-video-container {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  vertical-align: middle;
+  width: 1em;
+  height: 1em;
+  border-radius: 50%;
+  overflow: hidden;
+  background: transparent;
+  box-shadow: none;
+  margin: 0 2px;
+}
+
+.circle-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  border-radius: 50%;
+  background: transparent;
+  transform: scale(2);
+  /* Center the zoomed video perfectly */
+  margin: 0;
+}
+
+
+/* h1, h2, h3, h4, h5, h6 {
+  font-family: 'Tajawal', Arial, sans-serif;
+} */
+
+
+
+.menu-btn {
+    position: absolute;
+    right: 100px;
+    top: 14px;
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.hero {
+  position: relative;
+  width: 100%;
+  min-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.mountain-img {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: auto;
+  z-index: 1;
+  pointer-events: none;
+  transition: transform 0.3s;
+}
+
+.hero-content {
+  text-align: center;
+  margin-top: -500px;
+  transition: opacity 0.3s, transform 0.3s;
+  z-index: 2;
+  position: relative;
+}
+
+.hero h1 {
+  font-size: 4rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+  background: linear-gradient(180deg, #5c5243 0%, #ad8716 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+
+.hero h1 span {
+    color: #ad8716; /* Add effect if needed */
+}
+
+.subtitle {
+    font-size: 1.3rem;
+    color: #333;
+    font-weight: 400;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.mountain-label {
+  position: absolute;
+  bottom: 120px;
+  left: 70px;
+  background: rgba(50,50,50,0.1);
+  padding: 20px;
+  border-radius: 12px;
+  z-index: 2;
+  transition: opacity 0.3s, transform 0.3s;
+}
+
+.mountain-label h2 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #f0f0f0;
+    text-shadow: 0px 2px 8px #444, 1px 1px 1px #666;
+    letter-spacing: 2px;
+}
+.soil-map-section {
+    width: 100%;
+    min-height: 600px;
+    background: linear-gradient(to top, #2c1c26 40%, #e8e4e3 100%);
+    position: relative;
+    overflow: visible;
+}
+
+.map-container {
+    position: relative;
+    width: 800px;
+    max-width: 90vw;
+    margin: 0 auto;
+    background: #fff;
+    border-radius: 28px;
+    box-shadow: 0 0 32px 4px rgba(55,40,30,0.12);
+    padding: 12px 20px 55px 20px;
+    margin-top: -80px;
+    z-index: 2;
+}
+
+.soil-map {
+    width: 100%;
+    border-radius: 18px;
+    border: 2px solid #edecec;
+}
+
+.map-legend {
+    position: absolute;
+    right: 24px;
+    top: 24px;
+    background: #fafeff;
+    padding: 18px 27px;
+    border-radius: 22px;
+    box-shadow: 0 3px 20px rgba(0,0,50,0.07);
+}
+
+.map-legend h3 {
+    margin: 0 0 14px 0;
+    font-size: 1.2rem;
+    color: #347ebc;
+}
+
+.map-legend ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.map-legend li {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+    font-size: 1rem;
+    color: #3a3331;
+}
+
+.legend-color {
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    margin-right: 10px;
+    margin-left: 0;
+}
+.protected { background: #e4381b; }
+.slight    { background: #f9a233; }
+.moderate  { background: #ecd212; }
+.high      { background: #59b84a; }
+.notmapped { background: #eaeaea; border: 1px solid #bbb; }
+
+.map-tabs {
+    position: absolute;
+    left: 50%;
+    bottom: -32px;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 12px;
+}
+
+.map-tabs button {
+    background: #edecec;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 14px;
+    font-size: 1rem;
+    color: #494949;
+    cursor: pointer;
+    font-weight: 500;
+    transition: background 0.18s;
+    outline: none;
+}
+
+.map-tabs button.active, .map-tabs button:hover {
+    background: #01cfff;
+    color: #fff;
+}
+
+.soil-texture-visual {
+    position: absolute;
+    left: 45px;
+    bottom: -80px;
+    width: 180px;
+    height: 180px;
+    z-index: 2;
+}
+
+.soil-texture-visual img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #fff;
+    box-shadow: 0 5px 18px 4px rgba(60,40,30,0.22);
+}
+.soil-groups-section {
+  background: linear-gradient(180deg, #e4f1f8 80%, #fafbfc 100%);
+  padding: 60px 0 40px 0;
+  width: 100%;
+}
+
+.soil-groups-header {
+  text-align: center;
+  margin-bottom: 36px;
+}
+
+.soil-groups-header h2 {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #714c25;
+  letter-spacing: 1px;
+  margin-bottom: 9px;
+}
+
+.soil-groups-header p {
+  font-size: 1.18rem;
+  color: #507085;
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+.soil-groups-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 34px;
+  justify-items: center;
+  max-width: 1320px;
+  margin: 0 auto;
+}
+
+.soil-card {
+  border-radius: 26px;
+  box-shadow: 0 5px 20px rgba(42,50,64,0.15);
+  overflow: hidden;
+  background: #fff;
+  position: relative;
+  width: 100%;
+  max-width: 278px;
+  height: 320px;
+  display: flex;
+  align-items: flex-end;
+}
+
+.soil-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  position: absolute;
+  top: 0; left: 0;
+  z-index: 1;
+}
+
+.card-overlay {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  padding: 40px 18px 14px 18px;
+  background: linear-gradient(to top, rgba(30,30,30,0.78) 60%, rgba(30,30,30,0.14) 100%);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-height: 120px;
+}
+
+.card-overlay h3 {
+  font-size: 1.08rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.card-overlay p {
+  font-size: 0.98rem;
+  margin: 0;
+}
+
+@media (max-width: 1100px) {
+  .soil-groups-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px;
+  }
+}
+@media (max-width: 700px) {
+  .soil-groups-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+  .soil-card {
+    max-width: 95vw;
+    height: 260px;
+  }
+  .soil-groups-header h2 {
+    font-size: 2rem;
+  }
+}
+.reported-maps-section {
+  background: linear-gradient(180deg, #d2f0fb 80%, #fafdff 100%);
+  padding: 48px 0 54px 0;
+}
+
+.reported-maps-title {
+  text-align: center;
+  font-size: 2.3rem;
+  color: #70471b;
+  font-weight: 700;
+  margin-bottom: 35px;
+  letter-spacing: 1px;
+}
+
+.reported-maps-grid {
+  display: flex;
+  gap: 38px;
+  justify-content: center;
+  align-items: flex-start;
+  max-width: 1470px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+}
+
+.map-card {
+  background: #fff;
+  border-radius: 24px;
+  box-shadow: 0 4px 32px 2px rgba(58, 52, 48, 0.13);
+  padding: 18px 10px 6px 10px;
+  width: 365px;
+  max-width: 95vw;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.map-card img {
+  border-radius: 16px;
+  width: 340px;
+  max-width: 88vw;
+  height: auto;
+  box-shadow: 0 2px 16px rgba(62,62,102,0.11);
+  display: block;
+}
+
+@media (max-width: 1150px) {
+  .reported-maps-grid {
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+  }
+  .map-card {
+    width: 97vw;
+    max-width: 550px;
+  }
+  .map-card img {
+    width: 98%;
+  }
+}
+.footer-section {
+  background: #131b20;
+  color: #efffff;
+  font-family: 'Montserrat', Arial, sans-serif;
+  padding: 46px 0 14px 0;
+  margin-top: 0;
+  border-top: 2px solid #222b35;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  max-width: 1240px;
+  margin: 0 auto 14px auto;
+  gap: 22px;
+}
+
+.footer-col {
+  flex: 1 1 0;
+  min-width: 250px;
+  padding: 0 10px;
+}
+
+.footer-brand .footer-logo-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.footer-logo-icon {
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.footer-title-ar {
+  font-size: 1.38rem;
+  font-weight: 600;
+  color: #30CB65;
+}
+
+.footer-title-en {
+  font-size: 1.09rem;
+  font-weight: 400;
+  color: #b9cddb;
+}
+
+.footer-desc {
+  margin-top: 16px;
+  font-size: 1.02rem;
+  color: #dee4e7;
+  max-width: 420px;
+}
+
+.footer-col-heading {
+  color: #30CB65;
+  font-size: 1.12rem;
+  font-weight: 500;
+  margin-bottom: 13px;
+}
+
+.footer-contact-item, .footer-program-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  margin-bottom: 13px;
+}
+
+.footer-contact-icon, .footer-program-icon {
+  color: #19d276;
+  font-size: 1.18rem;
+  min-width: 26px;
+}
+
+.footer-program-title {
+  font-weight: 500;
+  font-size: 1.04rem;
+}
+.footer-program-desc {
+  color: #c3ebbc;
+  font-size: 0.96rem;
+}
+
+.footer-bottom-row {
+  border-top: 1px solid #304050;
+  padding-top: 18px;
+  font-size: 0.98rem;
+  color: #e5ecec;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1240px;
+  margin: 0 auto 0 auto;
+}
+
+.footer-links a {
+  color: #b0f2ca;
+  font-size: 0.96rem;
+  text-decoration: none;
+  margin-right: 30px;
+  transition: color 0.18s;
+}
+.footer-links a:last-child { margin-right: 0; }
+.footer-links a:hover { color: #79ffce; }
+
+.footer-partner-note {
+  text-align: left;
+  color: #bacad4;
+  font-size: 0.95rem;
+  margin: 16px 0 0 60px;
+}
+
+@media (max-width: 950px) {
+  .footer-content {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+  .footer-col {
+    min-width: 0;
+    padding: 0;
+    margin-bottom: 10px;
+  }
+  .footer-bottom-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+}
+
+
